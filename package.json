@@ -1,0 +1,33 @@
+{
+  "name": "improved-notion-mcp",
+  "version": "1.0.0",
+  "description": "Enhanced Notion MCP server with better markdown conversion and composite tools",
+  "main": "./dist/index.js",
+  "type": "module",
+  "bin": {
+    "improved-notion-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["mcp", "notion", "model-context-protocol", "ai", "cursor", "claude"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@notionhq/client": "^5.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
